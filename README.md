@@ -2,7 +2,7 @@
 My name is Viet Anh. I am a Student, majoring in Software Engineering. <br>
 ## 📫 How to reach me: 
 
-[![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/anhtv03/) [![GitHub](https://i.stack.imgur.com/tskMh.png) GitHub](https://github.com/anhtv03)
+[![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/anhtv03/) [![GitHub](https://i.stack.imgur.com/tskMh.png) GitHub](https://github.com/anhtv-03-anhtv)
 
 
 
